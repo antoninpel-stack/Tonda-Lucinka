@@ -380,7 +380,7 @@
         .upload-nav-top {
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            justify-content: flex-start;
             gap: 10px;
             font-size: 12px;
         }
@@ -390,6 +390,7 @@
             align-items: center;
             gap: 8px;
             min-width: 0;
+            width: 100%;
         }
 
         .upload-nav-badge {
@@ -411,12 +412,6 @@
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
-        }
-
-        .upload-nav-percent {
-            font-weight: 700;
-            color: var(--accent);
-            flex-shrink: 0;
         }
 
         .garland-stage {
@@ -452,10 +447,10 @@
             flex-direction: column;
             align-items: center;
             transform-origin: top center;
-            opacity: 0.34;
-            filter: grayscale(0.65) brightness(0.75);
-            transform: scale(0.9);
-            transition: opacity 0.25s var(--ease-smooth), transform 0.35s var(--spring-gentle), filter 0.25s var(--ease-smooth);
+            opacity: 0.25;
+            filter: grayscale(0.75) brightness(0.7);
+            transform: scale(0.88);
+            transition: opacity 0.28s var(--ease-smooth), transform 0.38s var(--spring-gentle), filter 0.28s var(--ease-smooth);
         }
 
         .ornament-item:nth-child(odd) {
@@ -469,7 +464,7 @@
         .ornament-item.is-lit {
             opacity: 1;
             filter: none;
-            transform: scale(1.06);
+            transform: scale(1.12);
         }
 
         .ornament-cap {
@@ -1473,7 +1468,6 @@
                     <span id="upload-nav-badge" class="upload-nav-badge"></span>
                     <span id="upload-nav-status" class="upload-nav-status"></span>
                 </div>
-                <span id="upload-nav-percent" class="upload-nav-percent font-mono-tech">0%</span>
             </div>
             <div class="garland-stage">
                 <svg class="garland-wire-svg" viewBox="0 0 400 36" preserveAspectRatio="none" aria-hidden="true">
@@ -1924,7 +1918,7 @@
                 key: 'christmas',
                 badge: 'Vánoce',
                 headerTitle: 'Vánoce',
-                uploadActiveLabel: 'Nahrávám vánoční fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: 'snow',
                 ornaments: [
                     { kind: 'bauble', color: '#ff4d5a' },
@@ -1943,7 +1937,7 @@
                 key: 'birthday',
                 badge: 'Lucinka narozeniny',
                 headerTitle: 'Lucinka narozeniny',
-                uploadActiveLabel: 'Ukládám narozeninové fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: 'confetti',
                 ornaments: [
                     { kind: 'bauble', color: '#ff7a90' },
@@ -1960,7 +1954,7 @@
                 key: 'birthday',
                 badge: 'Tonda narozeniny',
                 headerTitle: 'Tonda narozeniny',
-                uploadActiveLabel: 'Ukládám narozeninové fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: 'confetti',
                 ornaments: [
                     { kind: 'bauble', color: '#56cfe1' },
@@ -1977,7 +1971,7 @@
                 key: 'holidays',
                 badge: 'Lucinka svátek',
                 headerTitle: 'Lucinka svátek',
-                uploadActiveLabel: 'Nahrávám sváteční fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: 'confetti',
                 ornaments: [
                     { kind: 'star', symbol: '✦', color: '#ffd166' },
@@ -1993,7 +1987,7 @@
                 key: 'holidays',
                 badge: 'Tonda svátek',
                 headerTitle: 'Tonda svátek',
-                uploadActiveLabel: 'Nahrávám sváteční fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: 'confetti',
                 ornaments: [
                     { kind: 'star', symbol: '✦', color: '#ffd166' },
@@ -2009,7 +2003,7 @@
                 key: 'anniversary',
                 badge: 'Výročí 29. 4.',
                 headerTitle: 'Výročí 29. 4.',
-                uploadActiveLabel: 'Ukládám fotky k výročí',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: 'petals',
                 ornaments: [
                     { kind: 'star', symbol: '♥', color: '#ff6b8b' },
@@ -2025,7 +2019,7 @@
                 key: 'valentine',
                 badge: 'Valentýn',
                 headerTitle: 'Valentýn',
-                uploadActiveLabel: 'Nahrávám valentýnské fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: null,
                 ornaments: [
                     { kind: 'star', symbol: '♥', color: '#ff5d8f' },
@@ -2041,7 +2035,7 @@
                 key: 'halloween',
                 badge: 'Halloween',
                 headerTitle: 'Halloween',
-                uploadActiveLabel: 'Nahrávám halloweenské fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: null,
                 ornaments: [
                     { kind: 'bauble', color: '#f28c38' },
@@ -2057,7 +2051,7 @@
                 key: 'spring',
                 badge: 'Jaro',
                 headerTitle: 'Jaro',
-                uploadActiveLabel: 'Nahrávám jarní fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: 'petals',
                 ornaments: [
                     { kind: 'bauble', color: '#52b788' },
@@ -2073,7 +2067,7 @@
                 key: 'summer',
                 badge: 'Léto',
                 headerTitle: 'Léto',
-                uploadActiveLabel: 'Nahrávám letní fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: null,
                 ornaments: [
                     { kind: 'star', symbol: '☀', color: '#ffb703' },
@@ -2089,7 +2083,7 @@
                 key: 'autumn',
                 badge: 'Podzim',
                 headerTitle: 'Podzim',
-                uploadActiveLabel: 'Nahrávám podzimní fotky',
+                uploadActiveLabel: 'Rozsvěcím světýlka a ukládám fotky...',
                 particles: 'leaves',
                 ornaments: [
                     { kind: 'bauble', color: '#c4561c' },
@@ -2439,14 +2433,13 @@
             zCounter: 12,
             uploadProgress: {
                 active: false,
-                percent: 0,
-                currentIndex: 0,
-                totalFiles: 0,
                 label: ''
             }
         };
 
         var uploadHideTimer = null;
+        var lightAnimInterval = null;
+        var lightStepIndex = 0;
         var lastGarlandThemeKey = null;
 
         function buildGarlandOrnaments(cfg) {
@@ -2470,18 +2463,46 @@
             lastGarlandThemeKey = cfg ? cfg.key : 'christmas';
         }
 
+        function stepLightsAnimation() {
+            var container = document.getElementById('garland-ornaments');
+            if (!container) return;
+            var items = container.querySelectorAll('.ornament-item');
+            var total = items.length;
+            if (!total) return;
+
+            var activeCount = (lightStepIndex % total) + 1;
+            for (var i = 0; i < total; i++) {
+                items[i].classList.toggle('is-lit', i < activeCount);
+            }
+            lightStepIndex += 1;
+        }
+
+        function startLightsLoop() {
+            if (lightAnimInterval) return;
+            stepLightsAnimation();
+            lightAnimInterval = setInterval(stepLightsAnimation, 320);
+        }
+
+        function stopLightsLoop() {
+            if (lightAnimInterval) {
+                clearInterval(lightAnimInterval);
+                lightAnimInterval = null;
+            }
+            lightStepIndex = 0;
+        }
+
         function updateUploadNavBar() {
             var bar = document.getElementById('upload-nav-bar');
             var badge = document.getElementById('upload-nav-badge');
             var status = document.getElementById('upload-nav-status');
-            var percentEl = document.getElementById('upload-nav-percent');
             var container = document.getElementById('garland-ornaments');
-            if (!bar || !badge || !status || !percentEl || !container) return;
+            if (!bar || !badge || !status || !container) return;
 
             var cfg = THEMES[state.activeThemeKey] || THEMES.christmas;
             var up = state.uploadProgress;
 
             if (!up.active) {
+                stopLightsLoop();
                 bar.classList.add('hidden');
                 return;
             }
@@ -2492,24 +2513,8 @@
 
             bar.classList.remove('hidden');
             badge.innerHTML = cfg.iconSvg + '<span>' + cfg.badge + '</span>';
-
-            var text = up.label || cfg.uploadActiveLabel;
-            if (up.totalFiles > 0) {
-                text += ' (' + Math.min(up.currentIndex, up.totalFiles) + '/' + up.totalFiles + ')';
-            }
-            status.textContent = text;
-            var pct = Math.max(0, Math.min(100, Math.round(up.percent)));
-            percentEl.textContent = pct + '%';
-
-            var items = container.querySelectorAll('.ornament-item');
-            var totalOrn = items.length;
-            var litCount = pct >= 100
-                ? totalOrn
-                : Math.max(1, Math.min(totalOrn, Math.ceil((pct / 100) * totalOrn)));
-
-            for (var i = 0; i < totalOrn; i++) {
-                items[i].classList.toggle('is-lit', i < litCount);
-            }
+            status.textContent = up.label || cfg.uploadActiveLabel;
+            startLightsLoop();
         }
 
         function setUploadProgress(next) {
@@ -2518,17 +2523,25 @@
                 clearTimeout(uploadHideTimer);
                 uploadHideTimer = null;
             }
-            updateUploadNavBar();
 
-            if (!state.uploadProgress.active && state.uploadProgress.percent === 100) {
-                uploadHideTimer = setTimeout(function () {
-                    state.uploadProgress.percent = 0;
-                    state.uploadProgress.currentIndex = 0;
-                    state.uploadProgress.totalFiles = 0;
-                    state.uploadProgress.label = '';
-                    updateUploadNavBar();
-                }, 850);
+            if (state.uploadProgress.active) {
+                updateUploadNavBar();
+                return;
             }
+
+            var container = document.getElementById('garland-ornaments');
+            if (container) {
+                stopLightsLoop();
+                var items = container.querySelectorAll('.ornament-item');
+                for (var i = 0; i < items.length; i++) {
+                    items[i].classList.add('is-lit');
+                }
+            }
+
+            uploadHideTimer = setTimeout(function () {
+                state.uploadProgress.label = '';
+                updateUploadNavBar();
+            }, 650);
         }
 
         function saveLocalCache() {
@@ -4076,7 +4089,6 @@
         function renderMonthRecapDetail(monthKey) {
             var groups = groupMemoriesByMonth();
             var rawItems = groups[monthKey] || [];
-            /* V recapu se vzpomínky řadí chronologicky od začátku měsíce (1.) do konce */
             var items = getMemoriesSortedByPhotoDateAsc(rawItems);
             var listEl = document.getElementById('months-library');
             var detailEl = document.getElementById('month-recap-detail');
@@ -4254,17 +4266,14 @@
             rerenderActiveView();
         }
 
-        function processUploadedPhotoFile(file, newId, fileIndex, totalFiles, callback) {
+        function processUploadedPhotoFile(file, newId, callback) {
             var filenameDate = extractDateFromFilename(file.name);
             var fallbackDate = file.lastModified ? formatDateToIso(new Date(file.lastModified)) : formatTodayIso();
             var cfg = THEMES[state.activeThemeKey] || THEMES.christmas;
 
             setUploadProgress({
                 active: true,
-                currentIndex: fileIndex + 1,
-                totalFiles: totalFiles,
-                label: cfg.uploadActiveLabel,
-                percent: Math.max(6, Math.round(((fileIndex + 0.15) / totalFiles) * 100))
+                label: cfg.uploadActiveLabel
             });
 
             idbPutBlob('full_' + newId, file);
@@ -4288,15 +4297,10 @@
                         var fullRef = storageRef(storage, fullPath);
                         var task = uploadBytesResumable(fullRef, file, { contentType: file.type || 'image/jpeg' });
 
-                        task.on('state_changed', function (snap) {
-                            var singleRatio = snap.totalBytes > 0 ? (snap.bytesTransferred / snap.totalBytes) : 0;
-                            var overallPct = ((fileIndex + singleRatio * 0.85) / totalFiles) * 100;
+                        task.on('state_changed', function () {
                             setUploadProgress({
                                 active: true,
-                                currentIndex: fileIndex + 1,
-                                totalFiles: totalFiles,
-                                label: cfg.uploadActiveLabel,
-                                percent: overallPct
+                                label: cfg.uploadActiveLabel
                             });
                         }, function () {
                             memBlobUrlCache[localFullUrl] = localFullUrl;
@@ -4331,13 +4335,6 @@
                                         });
                                 })
                                 .then(function (urls) {
-                                    setUploadProgress({
-                                        active: true,
-                                        currentIndex: fileIndex + 1,
-                                        totalFiles: totalFiles,
-                                        label: cfg.uploadActiveLabel,
-                                        percent: ((fileIndex + 1) / totalFiles) * 100
-                                    });
                                     callback({
                                         image: urls.thumbUrl,
                                         imageUrl: urls.fullUrl,
@@ -4515,13 +4512,17 @@
                 if (!files.length) return;
 
                 var totalFiles = files.length;
-                showToast('Nahrávám...');
+                var cfg = THEMES[state.activeThemeKey] || THEMES.christmas;
+                setUploadProgress({
+                    active: true,
+                    label: cfg.uploadActiveLabel
+                });
                 var touchedMonths = {};
                 var processed = 0;
 
                 files.forEach(function (file, index) {
                     var newId = 'u-' + Date.now() + '-' + index;
-                    processUploadedPhotoFile(file, newId, index, totalFiles, function (photoData) {
+                    processUploadedPhotoFile(file, newId, function (photoData) {
                         state.zCounter += 1;
 
                         var newItem = {
@@ -4553,10 +4554,7 @@
                             saveState();
                             setUploadProgress({
                                 active: false,
-                                percent: 100,
-                                currentIndex: totalFiles,
-                                totalFiles: totalFiles,
-                                label: 'Nahráno'
+                                label: ''
                             });
                             rerenderActiveView();
                             showToast('Uloženo (' + state.deviceAuthor + ')');
